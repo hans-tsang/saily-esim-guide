@@ -872,6 +872,54 @@ input[type="range"] {
   max-width: 680px;
 }
 
+/* Field-Tested Review Box */
+.review-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow);
+}
+
+.review-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.review-head h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.review-box p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.tested-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.tested-chip {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  color: var(--primary-dark);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .hero-grid,
