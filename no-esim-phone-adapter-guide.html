@@ -62,7 +62,7 @@
         "name": "Why is my Saily eSIM not connecting automatically on Oppo or other Android phones?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Some Android devices (such as Oppo, Realme, or OnePlus) do not auto-configure the APN. Go to Settings > Mobile Network > Access Point Names (APN), add a new APN with APN set to wbdata (leave Username and Password blank), save, select it, and enable Data Roaming."
+          "text": "This is a well-known issue on OPPO (ColorOS) and some Android phones with Webbing-powered eSIMs like Saily, where the wbdata APN is missing or only mms.wbdata is listed. Go to Settings > Mobile Network (or SIM card & mobile data) > select your eSIM > Access Point Names (APN), tap + (Add), set Name to wbdata, APN to wbdata, and APN type to default,ia,dun (leave everything else blank), save, select wbdata, and ensure Data Roaming is turned on."
         }
       }
     ]
@@ -237,18 +237,18 @@
 
         <div class="review-box" style="margin-top:28px;">
           <div class="review-head">
-            <span class="pill-green">Real-World Android / Oppo Fix</span>
-            <h3>Android (e.g., Oppo) Not Connecting Automatically? Set APN to <code>wbdata</code></h3>
+            <span class="pill-green">Well-Known OPPO / Android Fix</span>
+            <h3>OPPO / Android Not Connecting Automatically? Set APN to <code>wbdata</code></h3>
           </div>
           <p>
-            From our real-world testing, some Android phones (especially <strong>Oppo</strong> and similar ColorOS/OxygenOS devices) may show signal bars but fail to auto-configure mobile data on Saily. Manually copying the iPhone APN setting fixes it immediately:
+            This is a <strong>well-known issue on OPPO (ColorOS)</strong> and some other Android phones using Webbing-powered eSIMs like <strong>Saily</strong>: the phone shows signal bars, but either the <code>wbdata</code> APN is missing or only <code>mms.wbdata</code> is listed. Manually adding the APN fixes it immediately:
           </p>
           <ol class="article-list" style="margin-top:12px;">
-            <li>Open <strong>Settings → Mobile Network → Select your Saily / eSIM adapter slot → Access Point Names (APN)</strong>.</li>
-            <li>Tap <strong>+ (Add New APN)</strong> and enter:
-              <br /><strong>Name:</strong> <code>Saily</code> &nbsp;|&nbsp; <strong>APN:</strong> <code>wbdata</code> &nbsp;|&nbsp; <strong>Username:</strong> <em>(leave blank)</em> &nbsp;|&nbsp; <strong>Password:</strong> <em>(leave blank)</em>
+            <li>Open <strong>Settings → Mobile Network (or SIM card &amp; mobile data) → Select your Saily / eSIM slot → Access Point Names (APN)</strong>.</li>
+            <li>Check if <code>wbdata</code> is listed. If it is missing or only <code>mms.wbdata</code> appears, tap <strong>+ (Add)</strong> and enter:
+              <br /><strong>Name:</strong> <code>wbdata</code> &nbsp;|&nbsp; <strong>APN:</strong> <code>wbdata</code> &nbsp;|&nbsp; <strong>APN type:</strong> <code>default,ia,dun</code> &nbsp;|&nbsp; <em>(leave Username, Password &amp; everything else blank)</em>
             </li>
-            <li>Save and select the new <code>wbdata</code> APN, ensure <strong>Data Roaming</strong> is ON, then toggle <strong>Airplane Mode ON → OFF</strong>.</li>
+            <li>Tap save, select the new <code>wbdata</code> profile, ensure <strong>Data Roaming</strong> is ON, and toggle <strong>Airplane Mode ON → OFF</strong>.</li>
           </ol>
         </div>
 

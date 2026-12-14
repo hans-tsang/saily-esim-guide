@@ -428,8 +428,8 @@
             <p>You can install your Saily eSIM ahead of time over Wi-Fi. The plan countdown begins when you arrive at your destination and connect to a supported local network.</p>
           </details>
           <details class="faq-item">
-            <summary>Android (e.g., Oppo) not connecting automatically on Saily?</summary>
-            <p>Some Android phones (such as Oppo) don't auto-fill the APN. Go to <strong>Settings → Mobile Network → Access Point Names (APN)</strong>, create a new APN with <strong>APN:</strong> <code>wbdata</code> (leave Username and Password blank), save and select it, turn on <strong>Data Roaming</strong>, and toggle Airplane Mode ON/OFF.</p>
+            <summary>OPPO / Android not connecting automatically on Saily? (Well-known <code>wbdata</code> APN fix)</summary>
+            <p>This is a well-known issue on OPPO (ColorOS) and some Android phones where <code>wbdata</code> is missing or only <code>mms.wbdata</code> is listed. Go to <strong>Settings → Mobile Network → Access Point Names (APN)</strong>, tap <strong>+ (Add)</strong>, enter <strong>Name:</strong> <code>wbdata</code>, <strong>APN:</strong> <code>wbdata</code>, <strong>APN type:</strong> <code>default,ia,dun</code> (leave everything else blank), save and select it, turn on <strong>Data Roaming</strong>, and toggle Airplane Mode ON/OFF.</p>
           </details>
         </div>
       </div>
