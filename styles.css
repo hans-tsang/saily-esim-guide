@@ -751,6 +751,58 @@ input[type="range"] {
   opacity: 1;
 }
 
+/* Subpages & Related Guides */
+.article-narrow {
+  max-width: 820px;
+}
+
+.article-list {
+  padding-left: 20px;
+  display: grid;
+  gap: 12px;
+  color: var(--text-muted);
+}
+
+.article-list strong {
+  color: var(--text);
+}
+
+.related-guides {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.related-guides h3 {
+  margin: 0 0 14px;
+  font-size: 1.15rem;
+}
+
+.guide-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.guide-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.guide-pill:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .hero-grid,
