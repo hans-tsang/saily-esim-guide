@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hans-tsang.github.io/saily-esim-guide/sitemap.xml
