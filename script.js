@@ -70,7 +70,7 @@
       if (gb <= 5) return "5 GB Plan";
       if (gb <= 10) return "10 GB Plan";
       if (gb <= 20) return "20 GB Plan";
-      return "Unlimited / Ultra Plan";
+      return "20 GB+ Plan (or top up)";
     }
 
     function updateCalculator() {
@@ -208,10 +208,10 @@
         tip: "Tested in South Africa—connects to premium local networks in Cape Town, Johannesburg & beyond.",
       },
       {
-        name: "Europe (30+ Countries)",
+        name: "Europe (Multi-Country)",
         region: "europe",
         typical: "10 GB – 20 GB (10–30 days)",
-        tip: "One regional eSIM covers France, Italy, Spain, Germany, UK, Netherlands, Austria & Poland.",
+        tip: "One regional eSIM can cover multiple countries—check the plan list. Tested in Amsterdam, Austria & Poland.",
         url: "europe-esim.html",
       },
       {
@@ -265,7 +265,7 @@
         const empty = createEl(
           "p",
           "",
-          `No destinations matched "${rawQuery}". Saily still covers 190+ destinations worldwide.`
+          `No destinations matched "${rawQuery}". Saily covers many more destinations—check the Saily app.`
         );
         empty.style.color = "#64748b";
         destGrid.appendChild(empty);
@@ -328,10 +328,10 @@
   if (adapterGrid) {
     const items = [
       {
-        name: "9eSIM (V2 / V3 / B-Series)",
+        name: "9eSIM",
         cat: "card",
         badge: "SIM CARD",
-        meta: "Open-source LPA friendly • Up to ~50 profiles",
+        meta: "Open-source LPA friendly • Multiple profiles",
         desc: "Popular removable eUICC nano-SIM adapter. Works with EasyEUICC, EasyLPAC, NekokoLPA2, USB readers, and Bluetooth writers. Great for HK/CN iPhones and Android.",
       },
       {
