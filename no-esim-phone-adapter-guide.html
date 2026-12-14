@@ -7,6 +7,18 @@
   <meta name="description" content="Phone has no built-in eSIM? Learn how to use physical eSIM adapters (9eSIM, BeeSIM, PlanB) and write eSIM profiles via USB computer reader, Bluetooth writer, Android, or iPhone with NekokoLPA2." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://hans-tsang.github.io/saily-esim-guide/no-esim-phone-adapter-guide.html" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#0d9488" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:title" content="No eSIM Phone? 9eSIM, BeeSIM &amp; PlanB Physical Adapter + NekokoLPA2 Guide (2026)" />
+  <meta property="og:description" content="Phone has no built-in eSIM? Learn how to use physical eSIM adapters (9eSIM, BeeSIM, PlanB) and write eSIM profiles via USB computer reader, Bluetooth writer, Android, or iPhone with NekokoLPA2." />
+  <meta property="og:url" content="https://hans-tsang.github.io/saily-esim-guide/no-esim-phone-adapter-guide.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RoamSmart eSIM Guide" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="No eSIM Phone? 9eSIM, BeeSIM &amp; PlanB Physical Adapter + NekokoLPA2 Guide (2026)" />
+  <meta name="twitter:description" content="Phone has no built-in eSIM? Learn how to use physical eSIM adapters (9eSIM, BeeSIM, PlanB) and write eSIM profiles via USB computer reader, Bluetooth writer, Android, or iPhone with NekokoLPA2." />
   <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
   {
@@ -273,109 +285,5 @@
   </div>
 
   <script src="script.js"></script>
-  <script>
-    (() => {
-      const items = [
-        {
-          name: "9eSIM (V2 / V3 / B-Series)",
-          cat: "card",
-          badge: "SIM CARD",
-          meta: "Open-source LPA friendly • Up to ~50 profiles",
-          desc: "Popular removable eUICC nano-SIM adapter. Works with EasyEUICC, EasyLPAC, NekokoLPA2, USB readers, and Bluetooth writers. Great for HK/CN iPhones and Android."
-        },
-        {
-          name: "BeeSIM Physical eSIM",
-          cat: "card",
-          badge: "SIM CARD",
-          meta: "Removable eUICC • Multi-profile storage",
-          desc: "Physical eSIM adapter card that lets non-eSIM phones download and switch between travel eSIM profiles via standard LPA apps or USB/Bluetooth card readers."
-        },
-        {
-          name: "PlanB Physical eSIM",
-          cat: "card",
-          badge: "SIM CARD",
-          meta: "Removable eUICC • STK profile switching",
-          desc: "Nano-SIM eUICC adapter designed for phones without built-in eSIM support. Write profiles via PC reader, Bluetooth writer, or Android, then switch via SIM Toolkit."
-        },
-        {
-          name: "USB PC/SC CCID Smart Card Reader",
-          cat: "writer",
-          badge: "USB WRITER",
-          meta: "Windows / macOS / Linux • Most reliable",
-          desc: "Plug into any computer (e.g., 9eSIM USB reader or ACR38U) to write eSIM profiles onto 9eSIM, BeeSIM, or PlanB using EasyLPAC or NekokoLPA2."
-        },
-        {
-          name: "Bluetooth CCID SIM Card Writer",
-          cat: "writer",
-          badge: "BLUETOOTH WRITER",
-          meta: "Portable wireless writing • Works with iPhone & Android",
-          desc: "Pocket-sized Bluetooth smart card reader that pairs wirelessly with NekokoLPA2 so you can write new eSIMs while traveling without carrying a laptop."
-        },
-        {
-          name: "NekokoLPA2 (iPhone / Android / PC)",
-          cat: "software",
-          badge: "APP / SOFTWARE",
-          meta: "iOS, Android, Windows, macOS, Linux",
-          desc: "Cross-platform open-source eUICC manager. Even iPhone users can write eSIM profiles to 9eSIM, BeeSIM, and PlanB using a Bluetooth or USB-C/Lightning reader."
-        },
-        {
-          name: "EasyLPAC (Desktop) & EasyEUICC (Android)",
-          cat: "software",
-          badge: "APP / SOFTWARE",
-          meta: "Open-source • Free",
-          desc: "EasyLPAC handles PC/Mac/Linux USB card readers, while EasyEUICC writes profiles directly inside OMAPI-compatible Android phones."
-        }
-      ];
-
-      const grid = document.getElementById("adapter-grid");
-      const search = document.getElementById("adapter-search");
-      let activeCat = "all";
-
-      function render() {
-        const q = (search?.value || "").trim().toLowerCase();
-        const filtered = items.filter((it) => {
-          const catOk = activeCat === "all" || it.cat === activeCat;
-          const qOk =
-            !q ||
-            it.name.toLowerCase().includes(q) ||
-            it.desc.toLowerCase().includes(q) ||
-            it.meta.toLowerCase().includes(q);
-          return catOk && qOk;
-        });
-
-        if (!filtered.length) {
-          grid.innerHTML = `<p style="color:#64748b;">No tools matched "${q}". Try searching "9eSIM", "BeeSIM", "PlanB", "Bluetooth", "USB", or "NekokoLPA2".</p>`;
-          return;
-        }
-
-        grid.innerHTML = filtered
-          .map(
-            (it) => `
-            <article class="dest-card">
-              <div class="dest-top">
-                <span class="dest-name">${it.name}</span>
-                <span class="dest-tag">${it.badge}</span>
-              </div>
-              <p class="dest-tip">${it.desc}</p>
-              <div class="dest-meta">${it.meta}</div>
-            </article>
-          `
-          )
-          .join("");
-      }
-
-      if (search) search.addEventListener("input", render);
-      document.querySelectorAll(".adapter-chip").forEach((chip) => {
-        chip.addEventListener("click", () => {
-          document.querySelectorAll(".adapter-chip").forEach((c) => c.classList.remove("active"));
-          chip.classList.add("active");
-          activeCat = chip.getAttribute("data-cat");
-          render();
-        });
-      });
-
-      render();
-    })();
-  </script>
 </body>
 </html>
