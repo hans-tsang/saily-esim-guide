@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>No eSIM Phone? 9eSIM, BeeSIM &amp; PlanB Physical Adapter + NekokoLPA2 Guide (2026)</title>
+  <meta name="description" content="Phone has no built-in eSIM? Learn how to use physical eSIM adapters (9eSIM, BeeSIM, PlanB) and write eSIM profiles via USB computer reader, Bluetooth writer, Android, or iPhone with NekokoLPA2." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://hans-tsang.github.io/saily-esim-guide/no-esim-phone-adapter-guide.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I use Saily or travel eSIMs if my phone has no eSIM?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can buy a physical removable eUICC SIM adapter such as 9eSIM, BeeSIM, or PlanB. It fits into your regular nano-SIM slot and stores multiple downloadable eSIM profiles."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can an iPhone without eSIM (such as Hong Kong or China dual-SIM models) write eSIM profiles to 9eSIM, BeeSIM, or PlanB?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. While iOS restricts apps from writing directly to the internal SIM tray, iPhone users can use NekokoLPA2 paired with a compatible Bluetooth or USB-C/Lightning CCID smart card reader to write eSIM profiles onto the card, and then switch profiles anytime inside iOS Settings > Cellular > SIM Toolkit (STK)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I write an eSIM profile to a physical adapter using a computer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Insert the 9eSIM, BeeSIM, or PlanB card into a USB PC/SC CCID smart card reader plugged into your Windows, macOS, or Linux computer, open EasyLPAC or NekokoLPA2, and paste the SM-DP+ address and activation code (or scan the QR code) to write the profile."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I switch eSIM profiles once they are written to the card?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Put the adapter back into your phone and open the built-in SIM Toolkit (STK) menu (Settings > Cellular > SIM Toolkit on iPhone, or the SIM Toolkit app on Android) to toggle between stored profiles without needing a computer or reader."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand"><span class="brand-mark" aria-hidden="true">✈</span><span>RoamSmart eSIM</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./">Home</a>
+        <a href="#adapters">Adapters</a>
+        <a href="#methods">How to Write</a>
+        <a href="#stk">Switch Profiles</a>
+        <a href="saily-promo-code.html">Promo Code</a>
+      </nav>
+      <button class="btn btn-sm btn-primary copy-trigger" data-code="HANSVE7940">Copy Code: HANSVE7940</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge">Non-eSIM Phone Solution • Works on HK/CN iPhones, Android &amp; Routers</div>
+          <h1>No eSIM on Your Phone? Use 9eSIM, BeeSIM, or PlanB Physical eSIM Adapters</h1>
+          <p class="hero-sub">
+            Even if your phone only has a physical SIM tray (like Hong Kong/China dual-SIM iPhones or older Androids), a removable eUICC card lets you load travel eSIMs via <strong>PC USB reader</strong>, <strong>Bluetooth writer</strong>, <strong>Android</strong>, or <strong>iPhone with NekokoLPA2</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#methods" class="btn btn-primary btn-lg">How to Write eSIMs</a>
+            <a href="#adapters" class="btn btn-outline btn-lg">Compare 9eSIM / BeeSIM / PlanB</a>
+          </div>
+          <ul class="trust-points">
+            <li>✓ Store 15–50+ eSIM profiles on one nano-SIM card</li>
+            <li>✓ Swap between iPhone, Android, tablets, and 4G/5G routers</li>
+            <li>✓ Switch active profiles anytime via built-in SIM Toolkit (STK)</li>
+          </ul>
+        </div>
+
+        <aside class="promo-card" aria-label="Saily Discount Code">
+          <div class="promo-card-header">
+            <span class="pill-green">Works With Physical Adapters</span>
+            <span class="promo-store">Saily eSIM</span>
+          </div>
+          <h2>Save $5–$10 on Your Travel eSIM</h2>
+          <p class="promo-desc">
+            Use Saily code <code>HANSVE7940</code> for <strong>$5 off Regular</strong> or <strong>$10 off Ultra</strong> plans.
+          </p>
+          <div class="code-box">
+            <div class="code-label">Saily Referral Code</div>
+            <div class="code-row">
+              <code class="code-value">HANSVE7940</code>
+              <button class="btn btn-primary copy-trigger" data-code="HANSVE7940">Copy</button>
+            </div>
+          </div>
+          <a href="https://saily.com" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-full">
+            Get a Saily Plan →
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Searchable Adapter & Writer Directory -->
+    <section id="adapters" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Search Physical eSIM Adapters &amp; Writing Tools</h2>
+          <p>Filter by brand (9eSIM, BeeSIM, PlanB), device (iPhone, Android, PC), or writer type (USB, Bluetooth, NekokoLPA2).</p>
+        </div>
+
+        <div class="dest-toolbar">
+          <input
+            type="search"
+            id="adapter-search"
+            class="search-input"
+            placeholder="Search (e.g. 9eSIM, BeeSIM, PlanB, NekokoLPA2, Bluetooth, USB, iPhone)..."
+            aria-label="Search physical eSIM adapters and tools"
+          />
+          <div class="filter-chips" role="group" aria-label="Filter adapter tools">
+            <button class="chip adapter-chip active" data-cat="all">All</button>
+            <button class="chip adapter-chip" data-cat="card">SIM Cards</button>
+            <button class="chip adapter-chip" data-cat="writer">Card Writers</button>
+            <button class="chip adapter-chip" data-cat="software">Apps / Software</button>
+          </div>
+        </div>
+
+        <div id="adapter-grid" class="dest-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4 Step-by-Step Writing Methods -->
+    <section id="methods" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>How to Write an eSIM Profile to 9eSIM, BeeSIM, or PlanB</h2>
+          <p>Pick whichever device you have—computer, Bluetooth reader, iPhone, or Android.</p>
+        </div>
+
+        <div class="method-grid">
+          <!-- Method 1: PC / USB -->
+          <article class="method-card">
+            <div class="method-tag">Method 1 • Windows / macOS / Linux</div>
+            <h3>Computer + USB SIM Card Writer (CCID Reader)</h3>
+            <p class="method-intro">Most reliable method—works with <strong>9eSIM</strong>, <strong>BeeSIM</strong>, <strong>PlanB</strong>, and almost any standard GSMA eUICC card.</p>
+            <ol class="article-list">
+              <li><strong>Get a USB PC/SC CCID smart card reader</strong> (e.g., 9eSIM USB reader, ACR38U, or standard nano-SIM USB reader).</li>
+              <li><strong>Insert your physical eSIM card</strong> into the reader (use a nano-to-full-SIM adapter if using a full-size smart card reader) and plug it into your computer.</li>
+              <li><strong>Open EasyLPAC or NekokoLPA2</strong> on Windows, macOS, or Linux and confirm the card's EID is detected.</li>
+              <li><strong>Add Profile:</strong> Click <em>Download / Add Profile</em>, paste your eSIM's <strong>SM-DP+ Address</strong> and <strong>Activation Code</strong> (or scan the QR code image), and click Download.</li>
+              <li><strong>Enable the profile</strong>, eject the card, and put it into your phone.</li>
+            </ol>
+          </article>
+
+          <!-- Method 2: Bluetooth -->
+          <article class="method-card">
+            <div class="method-tag">Method 2 • Portable / Wireless</div>
+            <h3>Bluetooth SIM Card Writer</h3>
+            <p class="method-intro">Ideal when traveling without a laptop—write new eSIM profiles on the go from your phone.</p>
+            <ol class="article-list">
+              <li><strong>Insert your 9eSIM, BeeSIM, or PlanB card</strong> into a portable Bluetooth CCID smart card writer (or power on your Bluetooth-enabled card writer).</li>
+              <li><strong>Pair via Bluetooth</strong> inside your LPA app (such as <strong>NekokoLPA2</strong> or the card's companion app).</li>
+              <li><strong>Scan the travel eSIM QR code</strong> (or paste the <code>LPA:1$...</code> activation string).</li>
+              <li><strong>Write &amp; activate:</strong> Wait 1–2 minutes for the profile to finish writing over Bluetooth, then move the nano-SIM back into your phone's SIM tray.</li>
+            </ol>
+          </article>
+
+          <!-- Method 3: iPhone + NekokoLPA2 -->
+          <article class="method-card method-highlight">
+            <div class="method-tag">Method 3 • iPhone (Including HK / CN Dual-SIM iPhones)</div>
+            <h3>iPhone Using NekokoLPA2</h3>
+            <p class="method-intro">iOS blocks apps from writing directly to the internal SIM tray—but <strong>NekokoLPA2</strong> solves this on iPhone using a Bluetooth or USB-C/Lightning reader.</p>
+            <ol class="article-list">
+              <li><strong>Install NekokoLPA2 on your iPhone</strong> (cross-platform open-source eUICC manager supporting iOS).</li>
+              <li><strong>Connect your card externally:</strong> Insert your 9eSIM, BeeSIM, or PlanB card into a supported <strong>Bluetooth CCID reader</strong> or <strong>USB-C/Lightning CCID reader</strong> connected to your iPhone.</li>
+              <li><strong>Open NekokoLPA2</strong>, select the connected reader, and verify your card's profile list loads.</li>
+              <li><strong>Download your eSIM:</strong> Scan your QR code or paste the SM-DP+ activation string to write the profile onto the card.</li>
+              <li><strong>Insert into your iPhone SIM tray:</strong> Once written, you can switch profiles directly on iPhone via <strong>SIM Toolkit (STK)</strong>—no reader needed while traveling!</li>
+            </ol>
+          </article>
+
+          <!-- Method 4: Android Direct -->
+          <article class="method-card">
+            <div class="method-tag">Method 4 • Android 10+ (No Extra Reader Needed)</div>
+            <h3>Direct on Android Phone (OMAPI)</h3>
+            <p class="method-intro">If you have an Android phone that supports OMAPI SIM access, you can write profiles right inside the SIM tray.</p>
+            <ol class="article-list">
+              <li><strong>Insert 9eSIM, BeeSIM, or PlanB</strong> into your Android phone's physical SIM slot.</li>
+              <li><strong>Open EasyEUICC, NekokoLPA2, or the card's official app</strong> (e.g., 9eSIM app).</li>
+              <li><strong>Scan your eSIM QR code</strong> and tap Download—the app writes the profile directly onto the SIM chip over Wi-Fi or mobile data.</li>
+              <li><strong>Move the SIM to any phone:</strong> Once written, you can keep it in Android or move it into an iPhone, iPad, or 4G/5G travel router.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Switching Profiles via STK -->
+    <section id="stk" class="section section-alt">
+      <div class="container article-narrow">
+        <h2>How to Switch eSIM Profiles Without a Computer (SIM Toolkit / STK)</h2>
+        <p style="color:#475569;">
+          Once you've written 2 or more eSIM profiles onto your 9eSIM, BeeSIM, or PlanB card, you can switch between them anytime right on your phone—even on an iPhone with no eSIM hardware:
+        </p>
+        <ul class="article-list">
+          <li><strong>On iPhone:</strong> Go to <em>Settings → Cellular (or Mobile Service) → SIM Applications / SIM Toolkit</em> → select your eSIM profile to enable it.</li>
+          <li><strong>On Android:</strong> Open the built-in <em>SIM Toolkit</em> app in your app drawer → choose <em>Profiles</em> → tap the profile you want active.</li>
+          <li><strong>Pro Tip:</strong> If signal doesn't appear immediately after switching, toggle <strong>Airplane Mode ON/OFF</strong> (or reboot once) and make sure <strong>Data Roaming</strong> is turned ON for that SIM slot.</li>
+        </ul>
+
+        <div class="related-guides">
+          <h3>Continue Exploring</h3>
+          <div class="guide-links">
+            <a href="saily-promo-code.html" class="guide-pill">Saily Promo Code ($5–$10 Off) →</a>
+            <a href="./#calculator" class="guide-pill">Travel Data Calculator →</a>
+            <a href="japan-esim.html" class="guide-pill">Japan eSIM →</a>
+            <a href="europe-esim.html" class="guide-pill">Europe eSIM →</a>
+            <a href="saily-vs-airalo.html" class="guide-pill">Saily vs. Airalo →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>RoamSmart eSIM Guide</strong>
+        <p class="footer-note">
+          Referral Disclosure: Using Saily code <code>HANSVE7940</code> gives you $5 off a Regular plan or $10 off an Ultra plan and may earn this site referral credit at no extra cost to you.
+        </p>
+      </div>
+      <div class="footer-right">
+        <a href="./" class="btn btn-outline btn-sm" style="color:#fff;border-color:#475569;">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    Code HANSVE7940 copied! Paste it at Saily checkout.
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    (() => {
+      const items = [
+        {
+          name: "9eSIM (V2 / V3 / B-Series)",
+          cat: "card",
+          badge: "SIM CARD",
+          meta: "Open-source LPA friendly • Up to ~50 profiles",
+          desc: "Popular removable eUICC nano-SIM adapter. Works with EasyEUICC, EasyLPAC, NekokoLPA2, USB readers, and Bluetooth writers. Great for HK/CN iPhones and Android."
+        },
+        {
+          name: "BeeSIM Physical eSIM",
+          cat: "card",
+          badge: "SIM CARD",
+          meta: "Removable eUICC • Multi-profile storage",
+          desc: "Physical eSIM adapter card that lets non-eSIM phones download and switch between travel eSIM profiles via standard LPA apps or USB/Bluetooth card readers."
+        },
+        {
+          name: "PlanB Physical eSIM",
+          cat: "card",
+          badge: "SIM CARD",
+          meta: "Removable eUICC • STK profile switching",
+          desc: "Nano-SIM eUICC adapter designed for phones without built-in eSIM support. Write profiles via PC reader, Bluetooth writer, or Android, then switch via SIM Toolkit."
+        },
+        {
+          name: "USB PC/SC CCID Smart Card Reader",
+          cat: "writer",
+          badge: "USB WRITER",
+          meta: "Windows / macOS / Linux • Most reliable",
+          desc: "Plug into any computer (e.g., 9eSIM USB reader or ACR38U) to write eSIM profiles onto 9eSIM, BeeSIM, or PlanB using EasyLPAC or NekokoLPA2."
+        },
+        {
+          name: "Bluetooth CCID SIM Card Writer",
+          cat: "writer",
+          badge: "BLUETOOTH WRITER",
+          meta: "Portable wireless writing • Works with iPhone & Android",
+          desc: "Pocket-sized Bluetooth smart card reader that pairs wirelessly with NekokoLPA2 so you can write new eSIMs while traveling without carrying a laptop."
+        },
+        {
+          name: "NekokoLPA2 (iPhone / Android / PC)",
+          cat: "software",
+          badge: "APP / SOFTWARE",
+          meta: "iOS, Android, Windows, macOS, Linux",
+          desc: "Cross-platform open-source eUICC manager. Even iPhone users can write eSIM profiles to 9eSIM, BeeSIM, and PlanB using a Bluetooth or USB-C/Lightning reader."
+        },
+        {
+          name: "EasyLPAC (Desktop) & EasyEUICC (Android)",
+          cat: "software",
+          badge: "APP / SOFTWARE",
+          meta: "Open-source • Free",
+          desc: "EasyLPAC handles PC/Mac/Linux USB card readers, while EasyEUICC writes profiles directly inside OMAPI-compatible Android phones."
+        }
+      ];
+
+      const grid = document.getElementById("adapter-grid");
+      const search = document.getElementById("adapter-search");
+      let activeCat = "all";
+
+      function render() {
+        const q = (search?.value || "").trim().toLowerCase();
+        const filtered = items.filter((it) => {
+          const catOk = activeCat === "all" || it.cat === activeCat;
+          const qOk =
+            !q ||
+            it.name.toLowerCase().includes(q) ||
+            it.desc.toLowerCase().includes(q) ||
+            it.meta.toLowerCase().includes(q);
+          return catOk && qOk;
+        });
+
+        if (!filtered.length) {
+          grid.innerHTML = `<p style="color:#64748b;">No tools matched "${q}". Try searching "9eSIM", "BeeSIM", "PlanB", "Bluetooth", "USB", or "NekokoLPA2".</p>`;
+          return;
+        }
+
+        grid.innerHTML = filtered
+          .map(
+            (it) => `
+            <article class="dest-card">
+              <div class="dest-top">
+                <span class="dest-name">${it.name}</span>
+                <span class="dest-tag">${it.badge}</span>
+              </div>
+              <p class="dest-tip">${it.desc}</p>
+              <div class="dest-meta">${it.meta}</div>
+            </article>
+          `
+          )
+          .join("");
+      }
+
+      if (search) search.addEventListener("input", render);
+      document.querySelectorAll(".adapter-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          document.querySelectorAll(".adapter-chip").forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          activeCat = chip.getAttribute("data-cat");
+          render();
+        });
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

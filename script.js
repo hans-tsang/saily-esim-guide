@@ -165,6 +165,13 @@
       typical: "10 GB – Ultra Plan",
       tip: "Ideal for multi-continent itineraries, flight crews, and digital nomads.",
     },
+    {
+      name: "No eSIM Phone? (9eSIM, BeeSIM, PlanB)",
+      region: "global",
+      typical: "USB Reader / Bluetooth / iPhone NekokoLPA2",
+      tip: "Add eSIM to any non-eSIM phone using a physical eUICC adapter card.",
+      url: "no-esim-phone-adapter-guide.html",
+    },
   ];
 
   const destGrid = document.getElementById("dest-grid");
@@ -179,7 +186,8 @@
       const textMatch =
         !query ||
         d.name.toLowerCase().includes(query) ||
-        d.tip.toLowerCase().includes(query);
+        d.tip.toLowerCase().includes(query) ||
+        d.typical.toLowerCase().includes(query);
       return regionMatch && textMatch;
     });
 
@@ -193,11 +201,11 @@
         (d) => `
         <article class="dest-card">
           <div class="dest-top">
-            <span class="dest-name">${d.name}</span>
+            <span class="dest-name">${d.url ? `<a href="${d.url}" style="color:inherit;text-decoration:none;">${d.name} →</a>` : d.name}</span>
             <span class="dest-tag">${d.region.toUpperCase()}</span>
           </div>
           <p class="dest-tip">${d.tip}</p>
-          <div class="dest-meta">Typical pick: ${d.typical}</div>
+          <div class="dest-meta">${d.url ? `<a href="${d.url}" style="color:inherit;">Read full guide: ${d.typical}</a>` : `Typical pick: ${d.typical}`}</div>
         </article>
       `
       )

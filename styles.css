@@ -803,6 +803,75 @@ input[type="range"] {
   color: var(--primary);
 }
 
+/* Writing Methods Grid & Callout Banner */
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.method-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.method-highlight {
+  border: 2px solid var(--primary);
+  background: #f0fdfa;
+}
+
+.method-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+}
+
+.method-card h3 {
+  margin: 4px 0 2px;
+  font-size: 1.15rem;
+}
+
+.method-intro {
+  margin: 0 0 6px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.callout-banner {
+  margin-top: 28px;
+  background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.callout-banner h3 {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+}
+
+.callout-banner p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.94rem;
+  max-width: 680px;
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .hero-grid,
