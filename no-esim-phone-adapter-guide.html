@@ -44,6 +44,14 @@
           "@type": "Answer",
           "text": "Put the adapter back into your phone and open the built-in SIM Toolkit (STK) menu (Settings > Cellular > SIM Toolkit on iPhone, or the SIM Toolkit app on Android) to toggle between stored profiles without needing a computer or reader."
         }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is my Saily eSIM not connecting automatically on Oppo or other Android phones?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Some Android devices (such as Oppo, Realme, or OnePlus) do not auto-configure the APN. Go to Settings > Mobile Network > Access Point Names (APN), add a new APN with APN set to wbdata (leave Username and Password blank), save, select it, and enable Data Roaming."
+        }
       }
     ]
   }
@@ -214,6 +222,23 @@
           <li><strong>On Android:</strong> Open the built-in <em>SIM Toolkit</em> app in your app drawer → choose <em>Profiles</em> → tap the profile you want active.</li>
           <li><strong>Pro Tip:</strong> If signal doesn't appear immediately after switching, toggle <strong>Airplane Mode ON/OFF</strong> (or reboot once) and make sure <strong>Data Roaming</strong> is turned ON for that SIM slot.</li>
         </ul>
+
+        <div class="review-box" style="margin-top:28px;">
+          <div class="review-head">
+            <span class="pill-green">Real-World Android / Oppo Fix</span>
+            <h3>Android (e.g., Oppo) Not Connecting Automatically? Set APN to <code>wbdata</code></h3>
+          </div>
+          <p>
+            From our real-world testing, some Android phones (especially <strong>Oppo</strong> and similar ColorOS/OxygenOS devices) may show signal bars but fail to auto-configure mobile data on Saily. Manually copying the iPhone APN setting fixes it immediately:
+          </p>
+          <ol class="article-list" style="margin-top:12px;">
+            <li>Open <strong>Settings → Mobile Network → Select your Saily / eSIM adapter slot → Access Point Names (APN)</strong>.</li>
+            <li>Tap <strong>+ (Add New APN)</strong> and enter:
+              <br /><strong>Name:</strong> <code>Saily</code> &nbsp;|&nbsp; <strong>APN:</strong> <code>wbdata</code> &nbsp;|&nbsp; <strong>Username:</strong> <em>(leave blank)</em> &nbsp;|&nbsp; <strong>Password:</strong> <em>(leave blank)</em>
+            </li>
+            <li>Save and select the new <code>wbdata</code> APN, ensure <strong>Data Roaming</strong> is ON, then toggle <strong>Airplane Mode ON → OFF</strong>.</li>
+          </ol>
+        </div>
 
         <div class="related-guides">
           <h3>Continue Exploring</h3>
